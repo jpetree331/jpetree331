@@ -1,6 +1,6 @@
 # Hi, I'm Jess
 
-**PhD chemist turned builder.** Three years deep in AI agents, stateful memory systems, and agentic workflows. I design the architecture, Claude writes the code, and I debug until it works.
+**PhD chemist turned builder.** Building, tinkering and experimenting with Ai since 2023: AI agents, stateful memory systems, and agentic workflows. I build with Claude Code — architecture, iteration, and a lot of debugging.
 
 Most of my work is built for other people — nonprofit platforms, community bots, automation layers — so it lives in private repos. I hope to fill out my public profile with more projects as time goes on.
 

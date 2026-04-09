@@ -12,7 +12,7 @@ Most of my work is built for other people — nonprofit platforms, community bot
 
 **[WoW-mythic-scheduler](https://github.com/jpetree331/WoW-mythic-scheduler)** — Timezone-aware group finder for WoW Mythic+ with real-time sync and a backtracking composition solver.
 
-**Private contract work** — Currently building platforms and automation layers for clients including nonprofits and AI consulting firms.
+**Private contract work** — Currently building platforms and automation layers for clients including nonprofits and small businesses.
 
 ## Interests
 

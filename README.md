@@ -4,7 +4,7 @@
 
 Most of my work is built for other people — nonprofit platforms, community bots, automation layers — so it lives in private repos. I hope to fill out my public profile with more projects as time goes on.
 
-## What I'm working on
+## Current Highlights
 
 **[stateful-agent](https://github.com/jpetree331/stateful-agent)** — A Discord agent with episodic memory, PostgreSQL persistence, and 40+ tools. The culmination of a year of experimenting with memory architectures.
 
